@@ -1,5 +1,7 @@
 # libFluxion
 
+My cringy attempt at making a data storage format that "should've better than XML or JSON" but obviously failed. Might try something better in the future but since this is cringe I'm just going to archive it.
+
 libFluxion is a C++ implementation of the Fluxion.
 
 libFluxion is written in C++ 11.
